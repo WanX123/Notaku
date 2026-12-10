@@ -1,6 +1,6 @@
 # NotaKu
 
-Aplikasi kasir/nota sederhana untuk UMKM. Repo ini adalah **monorepo** yang berisi aplikasi Android dan API backend (PHP + MySQL).
+Aplikasi kasir/nota sederhana untuk UMKM. Repo ini adalah repo yang berisi aplikasi Android dan API backend (PHP + MySQL).
 
 ## Struktur
 - `android/` — aplikasi Android (Kotlin, ViewBinding, Retrofit + Gson)
