@@ -1,0 +1,5 @@
+# Salin file ini menjadi local.properties (tidak di-commit), sesuaikan path SDK-mu.
+sdk.dir=C\:\\AndroidSDK
+
+# Opsional: base URL API (jika ingin dikelola lewat buildConfig)
+# baseUrl=http://10.0.2.2/NotaKu-Baru/api/

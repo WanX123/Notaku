@@ -1,0 +1,24 @@
+# ---- Android ----
+*.iml
+.gradle/
+.kotlin/
+.idea/
+local.properties
+build/
+captures/
+.cxx/
+.externalNativeBuild/
+*.apk
+*.aab
+
+# ---- Backend / runtime ----
+backend/uploads/
+*.log
+.env
+Thumbs.db
+.DS_Store
+
+# ---- File desain & lock Office (dikecualikan) ----
+*.pptx
+*.figcraft
+~$*
