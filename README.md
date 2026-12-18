@@ -1,6 +1,6 @@
 # NotaKu
 
-Aplikasi kasir Android (Kotlin) dengan backend PHP dan MySQL untuk tugas P12.
+Aplikasi kasir Android (Kotlin) dengan backend PHP dan MySQL.
 
 ## Fitur
 
