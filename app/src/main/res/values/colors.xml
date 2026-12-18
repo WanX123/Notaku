@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Brand Colors (NotaKu Teal - selaras figma) -->
+    <color name="primary">#FF0FB5A0</color>
+    <color name="primary_dark">#FF0A9886</color>
+    <color name="primary_light">#FFCDF1EA</color>
+    <color name="primary_surface">#FFE8F8F5</color>
+    <color name="primary_border">#FF9ADBD0</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_splash_start">#FF14C2A7</color>
+    <color name="gradient_splash_end">#FF0E93C9</color>
+    <color name="gradient_card_start">#FF0FB5A0</color>
+    <color name="gradient_card_end">#FF2F80ED</color>
+
+    <!-- Neutrals & Surfaces -->
+    <color name="bg_screen">#FFF5F8F8</color>
+    <color name="surface_white">#FFFFFFFF</color>
+    <color name="surface_subtle">#FFE8F8F5</color>
+    <color name="border_subtle">#FFE4EBEA</color>
+    <color name="divider_color">#FFE4EBEA</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#FF0F1E2E</color>
+    <color name="text_secondary">#FF3B4B5B</color>
+    <color name="text_muted">#FF7B8895</color>
+
+    <!-- Semantic / Accents -->
+    <color name="success_green">#FF0FB5A0</color>
+    <color name="success_bg">#FFE8F8F5</color>
+    <color name="warning_amber">#FFF59E0B</color>
+    <color name="warning_bg">#FFFEF5E6</color>
+    <color name="info_blue">#FF2F80ED</color>
+    <color name="info_bg">#FFEBF3FE</color>
+    <color name="danger_red">#FFEF4444</color>
+    <color name="danger_bg">#FFFEE2E2</color>
+    <color name="purple_accent">#FF7C3AED</color>
+    <color name="purple_bg">#FFEDE9FE</color>
+    <color name="dark_bar">#FF0F1E2E</color>
+</resources>
